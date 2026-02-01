@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "arithmetic",
+  "version": "${version}",
+  "name": "Arithmetic Training",
+  "description": "An arithmetic training mod.",
+  "authors": [
+    "Jules"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/arithmetic/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.arithmetic.ArithmeticMod"
+    ],
+    "client": [
+      "com.example.arithmetic.client.ArithmeticClientMod"
+    ]
+  },
+  "mixins": [
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
